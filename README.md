@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/param7-arc/leetmax/tree/master/0151-reverse-words-in-a-string) |
 | [0409-longest-palindrome](https://github.com/param7-arc/leetmax/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/param7-arc/leetmax/tree/master/0415-add-strings) |
 | [1021-remove-outermost-parentheses](https://github.com/param7-arc/leetmax/tree/master/1021-remove-outermost-parentheses) |
@@ -48,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/param7-arc/leetmax/tree/master/1021-remove-outermost-parentheses) |
+## Two Pointers
+|  |
+| ------- |
+| [0151-reverse-words-in-a-string](https://github.com/param7-arc/leetmax/tree/master/0151-reverse-words-in-a-string) |
 <!---LeetCode Topics End-->
