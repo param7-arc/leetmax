@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0409-longest-palindrome](https://github.com/param7-arc/leetmax/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/param7-arc/leetmax/tree/master/0415-add-strings) |
+| [1021-remove-outermost-parentheses](https://github.com/param7-arc/leetmax/tree/master/1021-remove-outermost-parentheses) |
 | [2785-sort-vowels-in-a-string](https://github.com/param7-arc/leetmax/tree/master/2785-sort-vowels-in-a-string) |
 ## Greedy
 |  |
@@ -39,4 +40,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/param7-arc/leetmax/tree/master/0415-add-strings) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/param7-arc/leetmax/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/param7-arc/leetmax/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
