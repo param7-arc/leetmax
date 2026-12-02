@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/param7-arc/leetmax/tree/master/0014-longest-common-prefix) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/param7-arc/leetmax/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/param7-arc/leetmax/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Binary Search
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/param7-arc/leetmax/tree/master/0014-longest-common-prefix) |
 | [0151-reverse-words-in-a-string](https://github.com/param7-arc/leetmax/tree/master/0151-reverse-words-in-a-string) |
 | [0409-longest-palindrome](https://github.com/param7-arc/leetmax/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/param7-arc/leetmax/tree/master/0415-add-strings) |
@@ -56,4 +58,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/param7-arc/leetmax/tree/master/0151-reverse-words-in-a-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/param7-arc/leetmax/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
