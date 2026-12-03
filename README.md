@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/param7-arc/leetmax/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/param7-arc/leetmax/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/param7-arc/leetmax/tree/master/0409-longest-palindrome) |
 ## String
 |  |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/param7-arc/leetmax/tree/master/0014-longest-common-prefix) |
 | [0151-reverse-words-in-a-string](https://github.com/param7-arc/leetmax/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/param7-arc/leetmax/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/param7-arc/leetmax/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/param7-arc/leetmax/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/param7-arc/leetmax/tree/master/0415-add-strings) |
 | [0796-rotate-string](https://github.com/param7-arc/leetmax/tree/master/0796-rotate-string) |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/param7-arc/leetmax/tree/master/0242-valid-anagram) |
 | [2785-sort-vowels-in-a-string](https://github.com/param7-arc/leetmax/tree/master/2785-sort-vowels-in-a-string) |
 ## Math
 |  |
