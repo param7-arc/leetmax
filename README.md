@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/param7-arc/leetmax/tree/master/0014-longest-common-prefix) |
+| [0042-trapping-rain-water](https://github.com/param7-arc/leetmax/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/param7-arc/leetmax/tree/master/0503-next-greater-element-ii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/param7-arc/leetmax/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/param7-arc/leetmax/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/param7-arc/leetmax/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/param7-arc/leetmax/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/param7-arc/leetmax/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/param7-arc/leetmax/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/param7-arc/leetmax/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/param7-arc/leetmax/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/param7-arc/leetmax/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/param7-arc/leetmax/tree/master/0148-sort-list) |
@@ -158,6 +161,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/param7-arc/leetmax/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/param7-arc/leetmax/tree/master/0503-next-greater-element-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/param7-arc/leetmax/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
