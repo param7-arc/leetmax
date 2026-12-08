@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/param7-arc/leetmax/tree/master/0014-longest-common-prefix) |
 | [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/param7-arc/leetmax/tree/master/0503-next-greater-element-ii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/param7-arc/leetmax/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/param7-arc/leetmax/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Binary Search
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/param7-arc/leetmax/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/param7-arc/leetmax/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/param7-arc/leetmax/tree/master/0503-next-greater-element-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/param7-arc/leetmax/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/param7-arc/leetmax/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
@@ -157,4 +159,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/param7-arc/leetmax/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
