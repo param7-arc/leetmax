@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/param7-arc/leetmax/tree/master/0014-longest-common-prefix) |
+| [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/param7-arc/leetmax/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/param7-arc/leetmax/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Binary Search
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/param7-arc/leetmax/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/param7-arc/leetmax/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/param7-arc/leetmax/tree/master/0451-sort-characters-by-frequency) |
+| [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/param7-arc/leetmax/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## String
 |  |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/param7-arc/leetmax/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/param7-arc/leetmax/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/param7-arc/leetmax/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
 | [1021-remove-outermost-parentheses](https://github.com/param7-arc/leetmax/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/param7-arc/leetmax/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
@@ -150,4 +153,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/param7-arc/leetmax/tree/master/0155-min-stack) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
