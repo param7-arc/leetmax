@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/param7-arc/leetmax/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/param7-arc/leetmax/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/param7-arc/leetmax/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/param7-arc/leetmax/tree/master/0142-linked-list-cycle-ii) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/param7-arc/leetmax/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0008-string-to-integer-atoi](https://github.com/param7-arc/leetmax/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/param7-arc/leetmax/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/param7-arc/leetmax/tree/master/0014-longest-common-prefix) |
@@ -182,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/param7-arc/leetmax/tree/master/0084-largest-rectangle-in-histogram) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/param7-arc/leetmax/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
