@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/param7-arc/leetmax/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/param7-arc/leetmax/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/param7-arc/leetmax/tree/master/0409-longest-palindrome) |
+| [0424-longest-repeating-character-replacement](https://github.com/param7-arc/leetmax/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/param7-arc/leetmax/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/param7-arc/leetmax/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/param7-arc/leetmax/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/param7-arc/leetmax/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/param7-arc/leetmax/tree/master/0415-add-strings) |
+| [0424-longest-repeating-character-replacement](https://github.com/param7-arc/leetmax/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/param7-arc/leetmax/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/param7-arc/leetmax/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/param7-arc/leetmax/tree/master/1021-remove-outermost-parentheses) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/param7-arc/leetmax/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/param7-arc/leetmax/tree/master/0424-longest-repeating-character-replacement) |
 | [1004-max-consecutive-ones-iii](https://github.com/param7-arc/leetmax/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/param7-arc/leetmax/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
