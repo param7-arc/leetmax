@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/param7-arc/leetmax/tree/master/0014-longest-common-prefix) |
 | [0042-trapping-rain-water](https://github.com/param7-arc/leetmax/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/param7-arc/leetmax/tree/master/0084-largest-rectangle-in-histogram) |
+| [0215-kth-largest-element-in-an-array](https://github.com/param7-arc/leetmax/tree/master/0215-kth-largest-element-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/param7-arc/leetmax/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/param7-arc/leetmax/tree/master/0735-asteroid-collision) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/param7-arc/leetmax/tree/master/0148-sort-list) |
+| [0215-kth-largest-element-in-an-array](https://github.com/param7-arc/leetmax/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/param7-arc/leetmax/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/param7-arc/leetmax/tree/master/0451-sort-characters-by-frequency) |
 | [2785-sort-vowels-in-a-string](https://github.com/param7-arc/leetmax/tree/master/2785-sort-vowels-in-a-string) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/param7-arc/leetmax/tree/master/0215-kth-largest-element-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/param7-arc/leetmax/tree/master/0451-sort-characters-by-frequency) |
 ## Bucket Sort
 |  |
@@ -165,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/param7-arc/leetmax/tree/master/0148-sort-list) |
+| [0215-kth-largest-element-in-an-array](https://github.com/param7-arc/leetmax/tree/master/0215-kth-largest-element-in-an-array) |
 ## Merge Sort
 |  |
 | ------- |
@@ -201,4 +205,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/param7-arc/leetmax/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/param7-arc/leetmax/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/param7-arc/leetmax/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
