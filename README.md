@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/param7-arc/leetmax/tree/master/0503-next-greater-element-ii) |
 | [0621-task-scheduler](https://github.com/param7-arc/leetmax/tree/master/0621-task-scheduler) |
 | [0735-asteroid-collision](https://github.com/param7-arc/leetmax/tree/master/0735-asteroid-collision) |
+| [0846-hand-of-straights](https://github.com/param7-arc/leetmax/tree/master/0846-hand-of-straights) |
 | [1004-max-consecutive-ones-iii](https://github.com/param7-arc/leetmax/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/param7-arc/leetmax/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/param7-arc/leetmax/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/param7-arc/leetmax/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/param7-arc/leetmax/tree/master/0496-next-greater-element-i) |
 | [0621-task-scheduler](https://github.com/param7-arc/leetmax/tree/master/0621-task-scheduler) |
+| [0846-hand-of-straights](https://github.com/param7-arc/leetmax/tree/master/0846-hand-of-straights) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/param7-arc/leetmax/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## String
 |  |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/param7-arc/leetmax/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/param7-arc/leetmax/tree/master/0409-longest-palindrome) |
 | [0621-task-scheduler](https://github.com/param7-arc/leetmax/tree/master/0621-task-scheduler) |
+| [0846-hand-of-straights](https://github.com/param7-arc/leetmax/tree/master/0846-hand-of-straights) |
 | [1903-largest-odd-number-in-string](https://github.com/param7-arc/leetmax/tree/master/1903-largest-odd-number-in-string) |
 ## Sorting
 |  |
@@ -77,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/param7-arc/leetmax/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/param7-arc/leetmax/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/param7-arc/leetmax/tree/master/0621-task-scheduler) |
+| [0846-hand-of-straights](https://github.com/param7-arc/leetmax/tree/master/0846-hand-of-straights) |
 | [2785-sort-vowels-in-a-string](https://github.com/param7-arc/leetmax/tree/master/2785-sort-vowels-in-a-string) |
 ## Math
 |  |
